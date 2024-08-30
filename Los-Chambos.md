@@ -17,16 +17,20 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 ### ENHANCEMENTS
 
 #### Done
-- Refactor Search Interface (Fabian Romero) Status: (Done)
-- Refactor Manager Classes (Fabian Romero) Status: (Done)
+- Refactor Search Interface in UML (Fabian Romero) Status: (Done)
+- Refactor Manager Classes in UML(Fabian Romero) Status: (Done)
 - Add unique ID to entities (Fabian Romero) Status: (Done)
+- Apply SRP in Book Model Class (Fabian Romero) Status: (Done)
+
+#### Code Review
+- Add Generics to Search Interface (Fabian Romero) Status: (Code Review)
 
 #### In Progress
-- Unit Tests for Search Criteria (Fabian Romero) Status: (In Progress)
 - Template method Improve (Gabriela Garcia) Status: (In Progress)
 - Organization of documentation (Gabriela Garcia) Status: (In Progress)
 - Improved Database (Leonardo Herrera) Status: (In Progress)
 - Pagination Class improve (Santiago Caballero) Status: (In Progress)
+- Add Abstract class for Managers (Fabian Romero) Status: (In Progress)
 
 #### Blocked
 # UML
