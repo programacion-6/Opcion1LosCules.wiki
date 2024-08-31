@@ -21,16 +21,19 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Refactor Manager Classes in UML(Fabian Romero) Status: (Done)
 - Add unique ID to entities (Fabian Romero) Status: (Done)
 - Apply SRP in Book Model Class (Fabian Romero) Status: (Done)
+- Add Files gitignore (Gabriela Garcia) Status: (Done)
+- Implement CI (Gabriela Garcia) Status: (Done)
+- Pagination Classs improve (Santiago Caballero) Status: (Done)
+- Organization of documentation (Gabriela Garcia) Status: (Done)
 
 #### Code Review
 - Add Generics to Search Interface (Fabian Romero) Status: (Code Review)
 
 #### In Progress
 - Template method Improve (Gabriela Garcia) Status: (In Progress)
-- Organization of documentation (Gabriela Garcia) Status: (In Progress)
 - Improved Database (Leonardo Herrera) Status: (In Progress)
-- Pagination Class improve (Santiago Caballero) Status: (In Progress)
 - Add Abstract class for Managers (Fabian Romero) Status: (In Progress)
+- Title validation Bug fix (Santiago Caballero) Status: (In Progress)
 
 #### Blocked
 # UML
