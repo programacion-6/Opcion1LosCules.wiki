@@ -27,7 +27,8 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Organization of documentation (Gabriela Garcia) Status: (Done)
 
 #### Code Review
-- Add Generics to Search Interface (Fabian Romero) Status: (Code Review)
+- apply generics to search interfaces (Fabian Romero) Status: (Code Review)
+- add abstract class for managers (Fabian Romero) Status: (Code Review)
 
 #### In Progress
 - Template method Improve (Gabriela Garcia) Status: (In Progress)
