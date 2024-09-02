@@ -29,6 +29,7 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Template method Improve (Gabriela Garcia) Status: (Done)
 - apply generics to search interfaces (Fabian Romero) Status: (Done)
 - add abstract class for managers (Fabian Romero) Status: (Done)
+- Improved PatronSearchMenu and BookSearchMenu (Gabriela Garcia) Status: (Done)
 
 #### Code Review
 
