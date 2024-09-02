@@ -23,13 +23,13 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Apply SRP in Book Model Class (Fabian Romero) Status: (Done)
 - Add Files gitignore (Gabriela Garcia) Status: (Done)
 - Implement CI (Gabriela Garcia) Status: (Done)
-- Pagination Classs improve (Santiago Caballero) Status: (Done)
+- Pagination Class improve (Santiago Caballero) Status: (Done)
 - Organization of documentation (Gabriela Garcia) Status: (Done)
-- Add Abstract class for Managers (Fabian Romero) Status: (Done)
 - Template method Improve (Gabriela Garcia) Status: (Done)
-- apply generics to search interfaces (Fabian Romero) Status: (Done)
-- add abstract class for managers (Fabian Romero) Status: (Done)
+- Apply generics to search interfaces (Fabian Romero) Status: (Done)
+- Add abstract class for managers repeated code(Fabian Romero) Status: (Done)
 - Improved PatronSearchMenu and BookSearchMenu (Gabriela Garcia) Status: (Done)
+- Add selection of entities by selectable list instead of by attributes (Fabian Romero) Status: (Done)
 
 #### Code Review
 
