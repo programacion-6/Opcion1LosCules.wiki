@@ -26,7 +26,7 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Pagination Class improve (Santiago Caballero) Status: (Done)
 - Organization of documentation (Gabriela Garcia) Status: (Done)
 - Template method Improve (Gabriela Garcia) Status: (Done)
-- Apply generics to search interfaces (Fabian Romero) Status: (Done)
+- Apply generics to search interfaces and make concrete classes of search criteria more extensible for different data types. (Fabian Romero) Status: (Done)
 - Add abstract class for managers repeated code(Fabian Romero) Status: (Done)
 - Improved PatronSearchMenu and BookSearchMenu (Gabriela Garcia) Status: (Done)
 - Add selection of entities by selectable list instead of by attributes (Fabian Romero) Status: (Done)
