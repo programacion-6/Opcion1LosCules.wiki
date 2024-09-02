@@ -25,18 +25,20 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Implement CI (Gabriela Garcia) Status: (Done)
 - Pagination Classs improve (Santiago Caballero) Status: (Done)
 - Organization of documentation (Gabriela Garcia) Status: (Done)
+- Add Abstract class for Managers (Fabian Romero) Status: (Done)
+- Template method Improve (Gabriela Garcia) Status: (Done)
+- apply generics to search interfaces (Fabian Romero) Status: (Done)
+- add abstract class for managers (Fabian Romero) Status: (Done)
 
 #### Code Review
-- apply generics to search interfaces (Fabian Romero) Status: (Code Review)
-- add abstract class for managers (Fabian Romero) Status: (Code Review)
 
 #### In Progress
-- Template method Improve (Gabriela Garcia) Status: (In Progress)
+
 - Improved Database (Leonardo Herrera) Status: (In Progress)
-- Add Abstract class for Managers (Fabian Romero) Status: (In Progress)
 - Title validation Bug fix (Santiago Caballero) Status: (In Progress)
 
 #### Blocked
+
 # UML
 
 
