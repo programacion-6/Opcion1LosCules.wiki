@@ -45,11 +45,13 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 **1. Strategy Pattern**
 
 **Ubicación:** En la gestión de búsqueda y reportes.
+
 **Descripción:** Se define una interfaz (ISearchStrategy) y varias clases concretas (SearchByTitle, SearchByAuthor, etc.) que implementan esta interfaz. Esto permite cambiar la estrategia de búsqueda sin modificar el código del cliente. Similarmente, en los reportes, el patrón de estrategia se aplica a la generación de diferentes tipos de informes (IReportStrategy, BorrowingHistoryReport, etc.).
 
 **2. Template Method**
 
 **Ubicación:** En las operaciones de préstamo.
+
 **Descripción:** La clase abstracta BorrowingOperation define el esqueleto del algoritmo en su método execute(), que llama a métodos específicos (validate(), updateRecords(), notifyPatron()). Las clases BorrowBook y ReturnBook implementan estos métodos de manera específica, permitiendo que el comportamiento general se mantenga, mientras que los detalles se dejan a las subclases. Este patrón se usa para definir un algoritmo en una clase base y permitir que las subclases alteren partes del algoritmo sin cambiar su estructura general.
 
 
