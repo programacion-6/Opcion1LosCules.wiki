@@ -31,6 +31,7 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 - Improved PatronSearchMenu and BookSearchMenu (Gabriela Garcia) Status: (Done)
 - Add selection of entities by selectable list instead of by attributes (Fabian Romero) Status: (Done)
 - Validate that a book was borrowed before to return it (Fabian Romero) Status: (Done)
+- Add due date to borrowing book operation (Fabian Romero) Status: (Done)
 
 #### Code Review
 
