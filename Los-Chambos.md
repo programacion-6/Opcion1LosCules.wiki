@@ -41,7 +41,6 @@ Conventions that [Los Chambos](https://docs.google.com/document/d/1CJfqssnU400UN
 #### In Progress
 
 - Improved Database (Leonardo Herrera) Status: (In Progress)
-- Title validation Bug fix (Santiago Caballero) Status: (In Progress)
 
 #### Blocked
 
